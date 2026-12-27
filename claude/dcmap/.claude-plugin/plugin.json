@@ -1,0 +1,16 @@
+{
+  "name": "dcmap",
+  "displayName": "dcmap",
+  "version": "1.0.0",
+  "description": "Look up US data center projects, pipelines, recent changes and local rules, with a data date and a page to cite.",
+  "icon": "./icon.png",
+  "author": { "name": "Rahil Banthia" },
+  "homepage": "https://dcmap.us/developers/",
+  "repository": "https://github.com/anotb/dcmap-plugins",
+  "license": "MIT",
+  "keywords": ["data centers", "energy", "research", "journalism"],
+  "documentationUrl": "https://dcmap.us/developers/",
+  "supportUrl": "https://dcmap.us/support/",
+  "privacyPolicyUrl": "https://dcmap.us/privacy/",
+  "termsOfServiceUrl": "https://dcmap.us/terms/"
+}

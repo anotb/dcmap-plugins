@@ -1,0 +1,8 @@
+{
+  "name": "dcmap",
+  "description": "US data center research tools",
+  "owner": { "name": "Rahil Banthia" },
+  "plugins": [
+    { "name": "dcmap", "source": "./claude/dcmap", "description": "Look up US data center projects, pipelines, recent changes and local rules, with a data date and a page to cite." }
+  ]
+}
